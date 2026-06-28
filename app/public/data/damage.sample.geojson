@@ -1,0 +1,94 @@
+{
+  "type": "FeatureCollection",
+  "_note": "Datos de muestra — reemplazar con el GeoJSON real de Copernicus EMSR884 / HOT",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "damage_level": "destroyed", "name": "Sector Maiquetía Centro (muestra)" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-66.955, 10.600], [-66.948, 10.600],
+          [-66.948, 10.595], [-66.955, 10.595], [-66.955, 10.600]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "damage_level": "destroyed", "name": "Sector La Guaira histórico (muestra)" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-66.940, 10.605], [-66.933, 10.605],
+          [-66.933, 10.600], [-66.940, 10.600], [-66.940, 10.605]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "damage_level": "severe", "name": "Sector Catia La Mar (muestra)" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-66.928, 10.610], [-66.920, 10.610],
+          [-66.920, 10.604], [-66.928, 10.604], [-66.928, 10.610]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "damage_level": "severe", "name": "Sector Naiguatá (muestra)" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-66.750, 10.620], [-66.740, 10.620],
+          [-66.740, 10.614], [-66.750, 10.614], [-66.750, 10.620]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "damage_level": "moderate", "name": "Acceso autopista (muestra)" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-66.945, 10.592], [-66.936, 10.592],
+          [-66.936, 10.587], [-66.945, 10.587], [-66.945, 10.592]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "damage_level": "moderate", "name": "Zona industrial (muestra)" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-66.970, 10.605], [-66.960, 10.605],
+          [-66.960, 10.598], [-66.970, 10.598], [-66.970, 10.605]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "damage_level": "possible", "name": "Altura El Ávila (muestra)" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-66.900, 10.550], [-66.880, 10.550],
+          [-66.880, 10.540], [-66.900, 10.540], [-66.900, 10.550]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "damage_level": "none", "name": "Puerto exterior (muestra)" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-66.965, 10.616], [-66.955, 10.616],
+          [-66.955, 10.610], [-66.965, 10.610], [-66.965, 10.616]
+        ]]
+      }
+    }
+  ]
+}
